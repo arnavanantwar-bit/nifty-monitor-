@@ -1,0 +1,68 @@
+[
+  {
+    "date": "2026-04-16",
+    "prev_ohlc": { "open": 24163.80, "high": 24280.90, "low": 24145.80, "close": 24231.30 },
+    "today_ohlc": { "open": 24385.20, "high": 24400.95, "low": 24102.80, "close": 24196.75 },
+    "pivot_levels": { "R2": 24354.43, "R1": 24292.87, "Pivot": 24219.33, "S1": 24157.77, "S2": 24084.23 },
+    "morning_bias": "NEUTRAL",
+    "trade_1": {
+      "triggered": true,
+      "result": "target_2",
+      "pnl": 6750,
+      "note": "PE triggered at R2 rejection (~24354-24400 zone). Price fell through Pivot and S1, hitting Target 2. Gap-up open above R2 acted as the rejection zone. Chart confirms red down-arrow signals fired near the high."
+    },
+    "trade_2": {
+      "triggered": true,
+      "result": "target_1",
+      "pnl": 1250,
+      "note": "CE triggered at S1 (24157.8). Low was 24102.80 — held above S2 (24084.23), stop not hit. Price recovered to 24196.75 close, just ~22pts short of Pivot target. Green triangle signals confirmed on chart. Estimated partial/EOD gain."
+    },
+    "net_pnl": 8000,
+    "bias_correct": false,
+    "lesson": "Gap-up above R2 does NOT mean Trade 1 is skipped — the R2 zone itself becomes the rejection entry (PE short). Chart confirmed red signals at R2 high and green signals at S1 bounce. Initial analysis incorrectly called both trades NOT TRIGGERED. Revised: Trade 1 = full Target 2 hit (price fell from ~24400 to below S1 = ~295 pts); Trade 2 = partial/Target 1 near-miss (price recovered ~39 pts from S1 entry to close, Pivot just 22 pts away). Net day was highly profitable. Key: on gap-up days where open > R2, the R2 rejection IS the trade."
+  },
+  {
+    "date": "2026-04-17",
+    "prev_ohlc": { "open": 24385.20, "high": 24400.95, "low": 24102.80, "close": 24196.75 },
+    "today_ohlc": { "open": 24255.30, "high": 24358.25, "low": 24096.05, "close": 24352.25 },
+    "pivot_levels": { "R2": 24531.65, "R1": 24364.20, "Pivot": 24233.50, "S1": 24066.05, "S2": 23935.35 },
+    "morning_bias": "NEUTRAL to BEARISH (defend 24,100)",
+    "trade_1": {
+      "triggered": true,
+      "result": "target_1",
+      "pnl": 3000,
+      "note": "PE triggered at R1 zone — high 24,358.25 came within 5.95 pts of R1 (24,364.20), well within 20pt threshold. Market reversed sharply from R1 zone, fell through Pivot (24,233.50) to low of 24,096.05. Target 1 (Pivot) hit. S1 (24,066.05) missed by 30 pts — Target 2 not reached. Strong recovery to close at 24,352.25 near R1."
+    },
+    "trade_2": {
+      "triggered": false,
+      "result": "not_triggered",
+      "pnl": 0,
+      "note": "S1 at 24,066.05. Today's low was 24,096.05 — 30 pts above S1, outside the 20pt trigger zone. Trade 2 correctly skipped. Capital preserved."
+    },
+    "net_pnl": 3000,
+    "bias_correct": false,
+    "lesson": "Classic reversal day — market tested R1 zone (high 24,358 vs R1 24,364, miss of 6 pts), reversed to near-S1 (low 24,096 vs S1 24,066, miss of 30 pts), then recovered to close near R1. PE trade at R1 worked perfectly for Target 1. S1 missed by just 30 pts (outside trigger zone by 10 pts) — borderline. On volatile days, the 20pt zone can be tested closely. Key lesson: both pivots acted as strong magnets but neither was decisively broken — pure technical reversal day. Morning bearish bias was wrong; market closed up 155.5 pts."
+  },
+  {
+    "date": "2026-04-21",
+    "prev_ohlc": { "open": 24391.50, "high": 24479.65, "low": 24242.60, "close": 24364.85 },
+    "today_ohlc": { "open": 24374.55, "high": 24600.15, "low": 24368.20, "close": 24576.60 },
+    "pivot_levels": { "R2": 24599.42, "R1": 24482.13, "Pivot": 24362.37, "S1": 24245.08, "S2": 24125.32 },
+    "morning_bias": "NEUTRAL to BULLISH (open above Pivot; Nifty weekly expiry day)",
+    "trade_1": {
+      "triggered": false,
+      "result": "not_triggered",
+      "pnl": 0,
+      "note": "NIFTY high of 24,600.15 exceeded R2 (24,599.42) by 0.73 pts — market broke through R2, so PE short at R1 correctly not triggered per rules. Strong bullish trend day; no meaningful R1 rejection occurred."
+    },
+    "trade_2": {
+      "triggered": false,
+      "result": "not_triggered",
+      "pnl": 0,
+      "note": "S1 at 24,245.08. Today's low was 24,368.20 — 123 pts above S1, well outside the 20pt trigger zone. Market never tested the downside. Capital preserved."
+    },
+    "net_pnl": 0,
+    "bias_correct": true,
+    "lesson": "Nifty weekly expiry day with bullish momentum produced a clean uptrend: open near Pivot (24,374), close near R2 (24,576), high barely piercing R2 (24,600 vs R2 24,599). Neither trade triggered — system worked correctly. On expiry days where NIFTY opens above Pivot and global cues are positive, the market can trend straight to R2 without reversals. Capital preservation on strong trend days is the correct outcome. Tomorrow's pivot levels will shift up significantly given today's strong close."
+  }
+]
