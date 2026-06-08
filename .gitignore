@@ -4,3 +4,17 @@ scripts/current.pine
 temp_*
 *.log
 discovery-log.json
+
+# Kite credentials — never commit
+kite-config.json
+
+# Personal trading data
+trade-log.json
+
+# Raw data dumps
+nifty_5min.json
+nifty_instruments.json
+india_vix.json
+backtest-pivot-results.json
+backtest-atr-results.json
+backtest-results.json
